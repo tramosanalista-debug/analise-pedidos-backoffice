@@ -1,0 +1,601 @@
+id,data_entrada,tipo_cliente,status,motivo_reprovacao,dias_analise
+1,2026-06-13,PF,Aprovado,,2
+2,2026-02-27,PF,Reprovado,Comprovante de posse do imóvel,1
+3,2026-06-01,PF,Reprovado,Documento de identificação,1
+4,2026-05-24,PF,Aprovado,,4
+5,2026-02-26,PF,Aprovado,,1
+6,2026-02-10,PF,Aprovado,,2
+7,2026-02-25,PJ,Reprovado,Documento de identificação,2
+8,2026-04-02,PJ,Aprovado,,2
+9,2026-04-28,PF,Aprovado,,4
+10,2026-01-21,PF,Aprovado,,3
+11,2026-05-28,PF,Reprovado,Comprovante de posse do imóvel,3
+12,2026-01-21,PJ,Aprovado,,5
+13,2026-03-13,PF,Aprovado,,2
+14,2026-04-05,PF,Aprovado,,1
+15,2026-06-05,PF,Aprovado,,2
+16,2026-02-11,PF,Aprovado,,2
+17,2026-06-25,PF,Aprovado,,1
+18,2026-02-28,PJ,Aprovado,,5
+19,2026-03-10,PF,Aprovado,,3
+20,2026-02-24,PF,Aprovado,,4
+21,2026-02-06,PF,Aprovado,,3
+22,2026-05-30,PF,Aprovado,,3
+23,2026-02-26,PJ,Reprovado,Documentos societários,2
+24,2026-01-29,PF,Reprovado,Comprovante de posse do imóvel,1
+25,2026-04-09,PF,Aprovado,,3
+26,2026-05-22,PJ,Reprovado,Documentos societários,7
+27,2026-05-18,PJ,Aprovado,,4
+28,2026-01-29,PF,Reprovado,Documento de identificação,3
+29,2026-05-09,PJ,Aprovado,,2
+30,2026-06-10,PF,Aprovado,,2
+31,2026-02-09,PF,Reprovado,Alvará ou habite-se,1
+32,2026-06-03,PF,Reprovado,Alvará ou habite-se,3
+33,2026-03-03,PF,Aprovado,,1
+34,2026-01-22,PJ,Aprovado,,6
+35,2026-02-02,PF,Aprovado,,2
+36,2026-03-09,PF,Aprovado,,2
+37,2026-05-19,PJ,Aprovado,,7
+38,2026-03-21,PF,Aprovado,,3
+39,2026-04-23,PJ,Aprovado,,3
+40,2026-02-27,PF,Reprovado,Comprovante de posse do imóvel,2
+41,2026-01-02,PF,Aprovado,,2
+42,2026-01-18,PJ,Aprovado,,2
+43,2026-05-12,PF,Aprovado,,2
+44,2026-05-19,PF,Aprovado,,4
+45,2026-03-04,PJ,Aprovado,,3
+46,2026-01-25,PF,Aprovado,,4
+47,2026-04-16,PF,Aprovado,,1
+48,2026-01-16,PF,Aprovado,,1
+49,2026-03-05,PF,Aprovado,,2
+50,2026-04-19,PF,Aprovado,,1
+51,2026-04-24,PJ,Aprovado,,2
+52,2026-01-13,PF,Aprovado,,1
+53,2026-01-24,PJ,Aprovado,,3
+54,2026-04-15,PF,Reprovado,Comprovante de posse do imóvel,1
+55,2026-02-12,PF,Aprovado,,3
+56,2026-04-27,PF,Aprovado,,4
+57,2026-02-09,PF,Reprovado,Documento de identificação,1
+58,2026-03-22,PF,Aprovado,,2
+59,2026-01-15,PJ,Reprovado,Comprovante de posse do imóvel,6
+60,2026-01-18,PF,Aprovado,,1
+61,2026-05-26,PF,Aprovado,,1
+62,2026-04-18,PF,Aprovado,,3
+63,2026-03-08,PF,Aprovado,,2
+64,2026-03-09,PF,Aprovado,,3
+65,2026-04-28,PF,Aprovado,,1
+66,2026-01-03,PF,Aprovado,,1
+67,2026-01-19,PF,Aprovado,,2
+68,2026-03-31,PJ,Aprovado,,4
+69,2026-03-14,PF,Aprovado,,3
+70,2026-06-06,PJ,Aprovado,,6
+71,2026-01-03,PF,Aprovado,,1
+72,2026-02-04,PF,Aprovado,,2
+73,2026-03-11,PF,Reprovado,Comprovante de posse do imóvel,3
+74,2026-05-10,PF,Aprovado,,1
+75,2026-01-24,PF,Aprovado,,1
+76,2026-01-01,PF,Reprovado,Alvará ou habite-se,2
+77,2026-04-24,PF,Aprovado,,1
+78,2026-01-29,PF,Aprovado,,2
+79,2026-05-20,PF,Aprovado,,2
+80,2026-04-21,PF,Aprovado,,1
+81,2026-04-02,PF,Aprovado,,1
+82,2026-04-01,PJ,Aprovado,,5
+83,2026-06-08,PJ,Aprovado,,3
+84,2026-02-11,PJ,Aprovado,,5
+85,2026-01-07,PF,Aprovado,,4
+86,2026-06-21,PJ,Aprovado,,4
+87,2026-02-10,PJ,Reprovado,Alvará ou habite-se,5
+88,2026-02-26,PF,Aprovado,,3
+89,2026-03-20,PJ,Aprovado,,3
+90,2026-01-07,PF,Aprovado,,3
+91,2026-01-18,PJ,Reprovado,Documentos societários,5
+92,2026-06-23,PJ,Aprovado,,2
+93,2026-01-30,PJ,Reprovado,Documentos societários,4
+94,2026-01-10,PF,Aprovado,,3
+95,2026-04-22,PF,Aprovado,,4
+96,2026-05-28,PF,Reprovado,Comprovante de posse do imóvel,2
+97,2026-04-04,PF,Aprovado,,3
+98,2026-06-09,PF,Aprovado,,3
+99,2026-05-10,PF,Aprovado,,4
+100,2026-06-28,PF,Reprovado,Comprovante de posse do imóvel,4
+101,2026-06-23,PJ,Reprovado,Documentos societários,5
+102,2026-05-21,PJ,Reprovado,Comprovante de posse do imóvel,6
+103,2026-06-05,PF,Aprovado,,4
+104,2026-06-22,PF,Aprovado,,2
+105,2026-06-18,PF,Aprovado,,3
+106,2026-01-24,PJ,Aprovado,,7
+107,2026-03-21,PF,Reprovado,Documento de identificação,2
+108,2026-05-02,PF,Aprovado,,4
+109,2026-04-17,PJ,Aprovado,,7
+110,2026-06-28,PF,Aprovado,,2
+111,2026-06-17,PF,Aprovado,,1
+112,2026-04-19,PF,Aprovado,,4
+113,2026-01-13,PF,Aprovado,,1
+114,2026-04-27,PF,Aprovado,,3
+115,2026-04-24,PF,Aprovado,,4
+116,2026-05-21,PF,Reprovado,Alvará ou habite-se,4
+117,2026-03-08,PJ,Aprovado,,4
+118,2026-05-14,PF,Aprovado,,4
+119,2026-01-20,PJ,Reprovado,Comprovante de posse do imóvel,6
+120,2026-01-21,PF,Aprovado,,2
+121,2026-06-30,PF,Aprovado,,3
+122,2026-05-19,PF,Reprovado,Alvará ou habite-se,4
+123,2026-05-30,PJ,Reprovado,Alvará ou habite-se,6
+124,2026-04-08,PF,Aprovado,,3
+125,2026-04-10,PJ,Aprovado,,5
+126,2026-05-18,PJ,Aprovado,,6
+127,2026-02-26,PF,Aprovado,,4
+128,2026-01-08,PF,Aprovado,,4
+129,2026-02-12,PJ,Aprovado,,6
+130,2026-05-17,PF,Aprovado,,1
+131,2026-01-22,PF,Reprovado,Comprovante de posse do imóvel,1
+132,2026-03-08,PF,Reprovado,Comprovante de posse do imóvel,4
+133,2026-03-13,PJ,Aprovado,,4
+134,2026-01-21,PF,Aprovado,,1
+135,2026-03-31,PF,Reprovado,Alvará ou habite-se,1
+136,2026-01-08,PJ,Reprovado,Documento de identificação,3
+137,2026-03-03,PF,Aprovado,,2
+138,2026-04-30,PF,Aprovado,,2
+139,2026-06-05,PF,Aprovado,,1
+140,2026-02-11,PJ,Reprovado,Documento de identificação,4
+141,2026-05-28,PF,Aprovado,,4
+142,2026-02-20,PF,Aprovado,,2
+143,2026-01-27,PF,Aprovado,,1
+144,2026-05-25,PJ,Reprovado,Documentos societários,4
+145,2026-01-18,PF,Aprovado,,4
+146,2026-05-06,PF,Aprovado,,4
+147,2026-02-09,PF,Aprovado,,3
+148,2026-06-07,PJ,Aprovado,,5
+149,2026-04-30,PF,Aprovado,,3
+150,2026-03-24,PJ,Aprovado,,2
+151,2026-03-13,PJ,Reprovado,Documentos societários,6
+152,2026-06-21,PF,Reprovado,Alvará ou habite-se,2
+153,2026-05-05,PF,Aprovado,,3
+154,2026-03-13,PJ,Aprovado,,4
+155,2026-05-23,PF,Aprovado,,1
+156,2026-03-03,PJ,Aprovado,,3
+157,2026-06-26,PF,Aprovado,,4
+158,2026-01-05,PF,Aprovado,,2
+159,2026-03-20,PF,Aprovado,,3
+160,2026-04-19,PJ,Aprovado,,4
+161,2026-06-29,PF,Aprovado,,2
+162,2026-01-31,PJ,Reprovado,Documentos societários,7
+163,2026-02-17,PF,Aprovado,,3
+164,2026-05-31,PJ,Aprovado,,4
+165,2026-01-26,PJ,Reprovado,Comprovante de posse do imóvel,4
+166,2026-01-04,PJ,Reprovado,Documento de identificação,2
+167,2026-05-22,PF,Aprovado,,4
+168,2026-01-27,PJ,Aprovado,,5
+169,2026-05-03,PF,Reprovado,Documento de identificação,4
+170,2026-01-30,PJ,Aprovado,,2
+171,2026-05-28,PF,Reprovado,Documento de identificação,3
+172,2026-01-22,PJ,Reprovado,Documentos societários,6
+173,2026-06-02,PJ,Reprovado,Documentos societários,5
+174,2026-04-24,PF,Aprovado,,4
+175,2026-03-20,PF,Reprovado,Alvará ou habite-se,1
+176,2026-02-23,PF,Aprovado,,1
+177,2026-02-10,PF,Aprovado,,2
+178,2026-01-01,PF,Aprovado,,4
+179,2026-03-16,PF,Aprovado,,3
+180,2026-06-29,PJ,Reprovado,Comprovante de posse do imóvel,4
+181,2026-06-10,PF,Aprovado,,2
+182,2026-04-19,PF,Aprovado,,2
+183,2026-03-10,PJ,Reprovado,Comprovante de posse do imóvel,4
+184,2026-06-02,PJ,Aprovado,,4
+185,2026-04-23,PF,Aprovado,,4
+186,2026-03-11,PF,Aprovado,,1
+187,2026-06-03,PF,Aprovado,,3
+188,2026-06-04,PF,Reprovado,Alvará ou habite-se,1
+189,2026-06-22,PJ,Aprovado,,3
+190,2026-05-01,PF,Aprovado,,3
+191,2026-02-16,PJ,Aprovado,,5
+192,2026-01-24,PF,Aprovado,,3
+193,2026-06-21,PF,Reprovado,Comprovante de posse do imóvel,4
+194,2026-03-15,PF,Aprovado,,1
+195,2026-04-27,PF,Aprovado,,1
+196,2026-04-14,PJ,Aprovado,,2
+197,2026-06-18,PJ,Aprovado,,2
+198,2026-02-18,PF,Aprovado,,4
+199,2026-06-10,PF,Reprovado,Documento de identificação,2
+200,2026-03-15,PF,Aprovado,,1
+201,2026-01-08,PJ,Aprovado,,3
+202,2026-02-10,PF,Reprovado,Comprovante de posse do imóvel,2
+203,2026-01-30,PF,Reprovado,Alvará ou habite-se,4
+204,2026-03-16,PF,Aprovado,,4
+205,2026-05-01,PF,Aprovado,,4
+206,2026-02-18,PJ,Aprovado,,3
+207,2026-01-18,PF,Aprovado,,4
+208,2026-03-29,PJ,Aprovado,,2
+209,2026-03-14,PJ,Aprovado,,6
+210,2026-06-18,PF,Reprovado,Comprovante de posse do imóvel,3
+211,2026-03-27,PF,Aprovado,,4
+212,2026-03-24,PJ,Aprovado,,3
+213,2026-05-27,PF,Aprovado,,4
+214,2026-01-12,PF,Aprovado,,4
+215,2026-04-09,PJ,Aprovado,,7
+216,2026-02-08,PF,Reprovado,Comprovante de posse do imóvel,3
+217,2026-01-26,PJ,Aprovado,,6
+218,2026-04-27,PF,Reprovado,Alvará ou habite-se,2
+219,2026-01-20,PF,Aprovado,,3
+220,2026-06-09,PF,Aprovado,,3
+221,2026-06-22,PJ,Aprovado,,4
+222,2026-06-10,PJ,Aprovado,,6
+223,2026-01-10,PF,Aprovado,,3
+224,2026-02-28,PJ,Aprovado,,2
+225,2026-06-12,PJ,Reprovado,Comprovante de posse do imóvel,4
+226,2026-01-08,PF,Aprovado,,3
+227,2026-04-02,PF,Reprovado,Comprovante de posse do imóvel,2
+228,2026-02-13,PF,Aprovado,,4
+229,2026-06-08,PF,Aprovado,,2
+230,2026-03-01,PF,Aprovado,,3
+231,2026-06-20,PF,Aprovado,,3
+232,2026-06-23,PF,Reprovado,Alvará ou habite-se,3
+233,2026-06-13,PJ,Aprovado,,5
+234,2026-03-19,PF,Aprovado,,4
+235,2026-01-28,PF,Aprovado,,3
+236,2026-06-29,PF,Aprovado,,4
+237,2026-03-12,PF,Aprovado,,1
+238,2026-06-05,PJ,Aprovado,,4
+239,2026-02-28,PF,Aprovado,,2
+240,2026-06-08,PF,Aprovado,,2
+241,2026-06-10,PF,Aprovado,,1
+242,2026-03-21,PJ,Reprovado,Comprovante de posse do imóvel,3
+243,2026-01-24,PJ,Reprovado,Documentos societários,3
+244,2026-02-03,PJ,Aprovado,,4
+245,2026-05-16,PF,Aprovado,,2
+246,2026-03-07,PJ,Aprovado,,4
+247,2026-03-28,PJ,Aprovado,,2
+248,2026-02-06,PJ,Reprovado,Documentos societários,7
+249,2026-04-12,PJ,Aprovado,,4
+250,2026-01-24,PJ,Reprovado,Documentos societários,5
+251,2026-04-05,PF,Aprovado,,4
+252,2026-06-13,PJ,Reprovado,Comprovante de posse do imóvel,2
+253,2026-06-08,PJ,Aprovado,,6
+254,2026-02-26,PF,Aprovado,,4
+255,2026-06-29,PF,Aprovado,,2
+256,2026-01-12,PJ,Reprovado,Documentos societários,2
+257,2026-03-02,PJ,Reprovado,Documentos societários,7
+258,2026-06-28,PJ,Aprovado,,7
+259,2026-02-09,PJ,Aprovado,,5
+260,2026-06-07,PF,Aprovado,,1
+261,2026-06-26,PF,Aprovado,,2
+262,2026-04-03,PF,Aprovado,,3
+263,2026-01-16,PF,Reprovado,Documento de identificação,4
+264,2026-01-24,PF,Aprovado,,1
+265,2026-01-13,PJ,Reprovado,Documento de identificação,6
+266,2026-02-22,PF,Aprovado,,2
+267,2026-05-31,PF,Aprovado,,3
+268,2026-02-07,PJ,Aprovado,,4
+269,2026-02-07,PJ,Aprovado,,3
+270,2026-01-29,PF,Reprovado,Documento de identificação,2
+271,2026-05-31,PF,Reprovado,Documento de identificação,4
+272,2026-05-15,PF,Reprovado,Comprovante de posse do imóvel,3
+273,2026-05-12,PF,Aprovado,,2
+274,2026-06-07,PF,Aprovado,,3
+275,2026-04-28,PF,Reprovado,Alvará ou habite-se,4
+276,2026-04-20,PF,Aprovado,,4
+277,2026-01-19,PJ,Reprovado,Documento de identificação,3
+278,2026-03-12,PF,Aprovado,,3
+279,2026-04-08,PJ,Aprovado,,5
+280,2026-05-10,PF,Reprovado,Comprovante de posse do imóvel,2
+281,2026-04-21,PF,Aprovado,,3
+282,2026-04-27,PF,Aprovado,,3
+283,2026-04-20,PF,Aprovado,,2
+284,2026-06-25,PJ,Reprovado,Alvará ou habite-se,2
+285,2026-04-21,PF,Aprovado,,2
+286,2026-05-23,PF,Aprovado,,3
+287,2026-06-21,PF,Aprovado,,4
+288,2026-01-14,PJ,Aprovado,,4
+289,2026-01-27,PF,Reprovado,Comprovante de posse do imóvel,2
+290,2026-01-28,PF,Aprovado,,1
+291,2026-03-13,PF,Aprovado,,1
+292,2026-06-05,PJ,Aprovado,,4
+293,2026-01-08,PF,Aprovado,,3
+294,2026-03-28,PF,Reprovado,Documento de identificação,4
+295,2026-01-18,PF,Aprovado,,1
+296,2026-01-24,PJ,Reprovado,Documentos societários,4
+297,2026-02-10,PF,Aprovado,,1
+298,2026-01-14,PF,Aprovado,,1
+299,2026-06-22,PF,Aprovado,,4
+300,2026-05-05,PF,Aprovado,,2
+301,2026-05-12,PF,Aprovado,,3
+302,2026-06-23,PF,Aprovado,,3
+303,2026-01-12,PF,Aprovado,,1
+304,2026-01-02,PF,Aprovado,,2
+305,2026-03-07,PF,Reprovado,Comprovante de posse do imóvel,4
+306,2026-02-14,PF,Aprovado,,2
+307,2026-05-09,PF,Aprovado,,3
+308,2026-01-19,PF,Aprovado,,4
+309,2026-01-05,PF,Reprovado,Comprovante de posse do imóvel,4
+310,2026-05-27,PF,Aprovado,,3
+311,2026-01-30,PF,Aprovado,,2
+312,2026-06-08,PF,Aprovado,,3
+313,2026-01-23,PF,Reprovado,Comprovante de posse do imóvel,4
+314,2026-05-15,PF,Aprovado,,3
+315,2026-02-26,PF,Reprovado,Comprovante de posse do imóvel,1
+316,2026-05-16,PF,Aprovado,,3
+317,2026-03-31,PJ,Aprovado,,3
+318,2026-03-02,PF,Aprovado,,2
+319,2026-06-04,PF,Aprovado,,1
+320,2026-02-15,PJ,Aprovado,,5
+321,2026-05-25,PJ,Aprovado,,6
+322,2026-06-14,PF,Aprovado,,3
+323,2026-02-08,PF,Aprovado,,3
+324,2026-03-12,PF,Aprovado,,1
+325,2026-03-21,PF,Reprovado,Comprovante de posse do imóvel,3
+326,2026-01-20,PF,Aprovado,,1
+327,2026-06-07,PF,Aprovado,,1
+328,2026-04-26,PJ,Aprovado,,3
+329,2026-03-24,PF,Aprovado,,1
+330,2026-04-26,PF,Aprovado,,3
+331,2026-01-22,PF,Reprovado,Documento de identificação,4
+332,2026-04-23,PF,Aprovado,,3
+333,2026-04-06,PJ,Aprovado,,4
+334,2026-06-23,PF,Aprovado,,3
+335,2026-01-17,PF,Aprovado,,4
+336,2026-03-14,PF,Aprovado,,2
+337,2026-03-27,PF,Aprovado,,3
+338,2026-03-21,PJ,Aprovado,,5
+339,2026-02-03,PF,Aprovado,,3
+340,2026-05-24,PF,Aprovado,,2
+341,2026-06-21,PJ,Aprovado,,7
+342,2026-05-15,PF,Aprovado,,3
+343,2026-01-05,PF,Reprovado,Documento de identificação,4
+344,2026-02-19,PF,Reprovado,Documento de identificação,1
+345,2026-05-10,PJ,Aprovado,,6
+346,2026-01-10,PF,Aprovado,,2
+347,2026-06-02,PF,Reprovado,Alvará ou habite-se,2
+348,2026-04-23,PF,Aprovado,,2
+349,2026-04-24,PF,Aprovado,,4
+350,2026-03-01,PF,Aprovado,,4
+351,2026-02-19,PF,Aprovado,,4
+352,2026-04-29,PJ,Aprovado,,6
+353,2026-05-16,PF,Reprovado,Documento de identificação,2
+354,2026-03-06,PF,Aprovado,,3
+355,2026-05-22,PJ,Aprovado,,6
+356,2026-02-01,PF,Aprovado,,3
+357,2026-04-26,PJ,Reprovado,Documentos societários,3
+358,2026-04-26,PJ,Aprovado,,5
+359,2026-01-14,PF,Aprovado,,4
+360,2026-01-21,PF,Reprovado,Alvará ou habite-se,3
+361,2026-02-07,PF,Aprovado,,4
+362,2026-06-28,PJ,Aprovado,,5
+363,2026-04-25,PF,Aprovado,,1
+364,2026-03-07,PF,Reprovado,Alvará ou habite-se,4
+365,2026-01-29,PJ,Reprovado,Documento de identificação,3
+366,2026-04-18,PF,Aprovado,,1
+367,2026-01-29,PJ,Aprovado,,6
+368,2026-01-05,PF,Aprovado,,2
+369,2026-03-16,PF,Aprovado,,2
+370,2026-05-27,PF,Aprovado,,1
+371,2026-05-15,PJ,Reprovado,Documentos societários,6
+372,2026-05-10,PF,Aprovado,,4
+373,2026-01-12,PF,Aprovado,,3
+374,2026-01-05,PF,Reprovado,Documento de identificação,1
+375,2026-05-29,PJ,Reprovado,Documento de identificação,6
+376,2026-03-28,PJ,Reprovado,Documentos societários,5
+377,2026-06-28,PF,Reprovado,Documento de identificação,4
+378,2026-01-10,PF,Reprovado,Documento de identificação,1
+379,2026-03-22,PJ,Aprovado,,6
+380,2026-05-02,PF,Aprovado,,2
+381,2026-03-15,PF,Aprovado,,3
+382,2026-03-11,PF,Aprovado,,4
+383,2026-04-23,PJ,Aprovado,,3
+384,2026-05-08,PF,Aprovado,,3
+385,2026-01-22,PJ,Reprovado,Documentos societários,3
+386,2026-05-20,PF,Reprovado,Comprovante de posse do imóvel,3
+387,2026-03-20,PF,Aprovado,,2
+388,2026-06-26,PF,Aprovado,,3
+389,2026-06-07,PJ,Reprovado,Alvará ou habite-se,2
+390,2026-01-20,PF,Aprovado,,2
+391,2026-01-08,PF,Aprovado,,4
+392,2026-01-09,PF,Aprovado,,3
+393,2026-04-03,PF,Aprovado,,2
+394,2026-06-23,PF,Aprovado,,4
+395,2026-01-20,PF,Aprovado,,4
+396,2026-03-22,PF,Aprovado,,1
+397,2026-01-07,PJ,Aprovado,,5
+398,2026-05-24,PF,Aprovado,,4
+399,2026-02-24,PJ,Reprovado,Alvará ou habite-se,5
+400,2026-02-21,PF,Aprovado,,4
+401,2026-02-14,PJ,Aprovado,,2
+402,2026-06-24,PJ,Aprovado,,7
+403,2026-03-30,PJ,Aprovado,,4
+404,2026-03-18,PJ,Aprovado,,7
+405,2026-06-13,PF,Aprovado,,2
+406,2026-02-01,PJ,Aprovado,,3
+407,2026-05-07,PF,Aprovado,,3
+408,2026-04-30,PJ,Aprovado,,6
+409,2026-01-23,PF,Aprovado,,4
+410,2026-05-15,PF,Aprovado,,1
+411,2026-02-02,PJ,Aprovado,,5
+412,2026-04-30,PF,Aprovado,,2
+413,2026-02-03,PF,Aprovado,,1
+414,2026-02-01,PF,Aprovado,,2
+415,2026-03-24,PJ,Reprovado,Alvará ou habite-se,6
+416,2026-03-14,PJ,Reprovado,Documentos societários,6
+417,2026-03-12,PF,Aprovado,,1
+418,2026-05-09,PF,Aprovado,,2
+419,2026-02-13,PF,Aprovado,,3
+420,2026-05-25,PF,Aprovado,,1
+421,2026-01-12,PJ,Aprovado,,4
+422,2026-06-16,PF,Aprovado,,1
+423,2026-05-08,PJ,Aprovado,,7
+424,2026-03-19,PF,Aprovado,,4
+425,2026-03-18,PF,Aprovado,,2
+426,2026-04-23,PF,Aprovado,,3
+427,2026-06-05,PF,Aprovado,,3
+428,2026-03-30,PJ,Reprovado,Comprovante de posse do imóvel,6
+429,2026-01-28,PF,Aprovado,,3
+430,2026-04-26,PF,Reprovado,Documento de identificação,4
+431,2026-06-07,PF,Aprovado,,2
+432,2026-03-25,PJ,Aprovado,,3
+433,2026-02-10,PF,Aprovado,,4
+434,2026-03-20,PF,Reprovado,Comprovante de posse do imóvel,4
+435,2026-03-03,PF,Aprovado,,1
+436,2026-03-14,PF,Aprovado,,4
+437,2026-03-15,PF,Aprovado,,4
+438,2026-02-04,PJ,Aprovado,,5
+439,2026-04-04,PF,Reprovado,Comprovante de posse do imóvel,3
+440,2026-05-22,PF,Aprovado,,4
+441,2026-05-21,PF,Aprovado,,1
+442,2026-02-02,PJ,Aprovado,,4
+443,2026-05-23,PJ,Aprovado,,3
+444,2026-06-04,PF,Aprovado,,1
+445,2026-01-10,PF,Aprovado,,4
+446,2026-05-13,PF,Aprovado,,2
+447,2026-03-25,PJ,Reprovado,Comprovante de posse do imóvel,6
+448,2026-03-18,PF,Aprovado,,4
+449,2026-05-25,PF,Aprovado,,3
+450,2026-03-26,PF,Aprovado,,3
+451,2026-06-26,PF,Aprovado,,3
+452,2026-06-17,PJ,Aprovado,,6
+453,2026-02-28,PJ,Aprovado,,3
+454,2026-05-15,PF,Aprovado,,4
+455,2026-02-07,PJ,Reprovado,Documentos societários,7
+456,2026-01-29,PF,Aprovado,,4
+457,2026-02-08,PF,Reprovado,Comprovante de posse do imóvel,4
+458,2026-01-16,PJ,Aprovado,,6
+459,2026-03-25,PJ,Aprovado,,5
+460,2026-03-22,PJ,Aprovado,,6
+461,2026-03-29,PF,Aprovado,,3
+462,2026-06-06,PF,Aprovado,,3
+463,2026-05-23,PF,Aprovado,,3
+464,2026-03-15,PJ,Aprovado,,5
+465,2026-03-23,PF,Aprovado,,3
+466,2026-03-15,PF,Aprovado,,4
+467,2026-04-12,PJ,Aprovado,,3
+468,2026-03-16,PF,Aprovado,,1
+469,2026-03-30,PJ,Aprovado,,7
+470,2026-05-03,PF,Aprovado,,3
+471,2026-05-24,PF,Reprovado,Comprovante de posse do imóvel,2
+472,2026-03-04,PF,Aprovado,,2
+473,2026-06-13,PF,Reprovado,Comprovante de posse do imóvel,4
+474,2026-01-26,PF,Reprovado,Alvará ou habite-se,2
+475,2026-04-15,PF,Aprovado,,4
+476,2026-05-03,PF,Aprovado,,3
+477,2026-03-24,PF,Reprovado,Alvará ou habite-se,2
+478,2026-05-17,PJ,Aprovado,,2
+479,2026-02-14,PF,Aprovado,,1
+480,2026-04-12,PJ,Reprovado,Documentos societários,4
+481,2026-01-10,PF,Aprovado,,1
+482,2026-03-27,PF,Aprovado,,4
+483,2026-02-04,PJ,Aprovado,,3
+484,2026-01-29,PF,Aprovado,,3
+485,2026-02-17,PF,Aprovado,,3
+486,2026-05-26,PF,Reprovado,Comprovante de posse do imóvel,4
+487,2026-04-20,PF,Reprovado,Comprovante de posse do imóvel,2
+488,2026-02-05,PF,Aprovado,,1
+489,2026-03-08,PF,Aprovado,,3
+490,2026-03-26,PF,Aprovado,,1
+491,2026-03-08,PF,Aprovado,,1
+492,2026-06-20,PF,Aprovado,,4
+493,2026-06-25,PF,Aprovado,,3
+494,2026-06-26,PF,Aprovado,,3
+495,2026-04-05,PF,Reprovado,Documento de identificação,2
+496,2026-04-27,PJ,Aprovado,,5
+497,2026-06-29,PF,Aprovado,,2
+498,2026-03-05,PF,Aprovado,,1
+499,2026-05-15,PF,Aprovado,,1
+500,2026-05-25,PF,Aprovado,,2
+501,2026-05-27,PF,Reprovado,Alvará ou habite-se,4
+502,2026-01-30,PF,Aprovado,,4
+503,2026-01-24,PJ,Aprovado,,2
+504,2026-04-27,PF,Aprovado,,1
+505,2026-05-24,PF,Aprovado,,1
+506,2026-04-12,PF,Reprovado,Documento de identificação,1
+507,2026-01-12,PF,Aprovado,,1
+508,2026-01-18,PJ,Aprovado,,4
+509,2026-04-15,PF,Reprovado,Comprovante de posse do imóvel,4
+510,2026-04-06,PJ,Aprovado,,5
+511,2026-04-07,PF,Aprovado,,2
+512,2026-06-17,PJ,Reprovado,Alvará ou habite-se,5
+513,2026-05-16,PF,Aprovado,,1
+514,2026-01-06,PJ,Aprovado,,7
+515,2026-05-20,PF,Aprovado,,2
+516,2026-03-05,PF,Reprovado,Documento de identificação,1
+517,2026-01-09,PJ,Aprovado,,2
+518,2026-03-03,PF,Reprovado,Documento de identificação,1
+519,2026-03-04,PJ,Aprovado,,3
+520,2026-05-19,PF,Aprovado,,1
+521,2026-02-05,PF,Aprovado,,3
+522,2026-05-28,PF,Aprovado,,3
+523,2026-03-02,PF,Reprovado,Comprovante de posse do imóvel,2
+524,2026-04-16,PF,Reprovado,Alvará ou habite-se,2
+525,2026-06-10,PF,Aprovado,,1
+526,2026-03-30,PJ,Aprovado,,6
+527,2026-03-23,PF,Aprovado,,3
+528,2026-04-07,PF,Aprovado,,2
+529,2026-02-27,PF,Aprovado,,4
+530,2026-01-15,PF,Aprovado,,2
+531,2026-04-10,PF,Reprovado,Comprovante de posse do imóvel,4
+532,2026-04-05,PF,Aprovado,,2
+533,2026-01-14,PF,Aprovado,,1
+534,2026-01-19,PF,Aprovado,,2
+535,2026-05-03,PF,Aprovado,,3
+536,2026-01-04,PF,Reprovado,Comprovante de posse do imóvel,4
+537,2026-03-04,PF,Aprovado,,4
+538,2026-03-03,PF,Aprovado,,4
+539,2026-04-30,PF,Aprovado,,3
+540,2026-04-03,PF,Aprovado,,1
+541,2026-05-01,PJ,Reprovado,Comprovante de posse do imóvel,4
+542,2026-04-16,PF,Aprovado,,2
+543,2026-01-05,PF,Aprovado,,4
+544,2026-03-17,PF,Aprovado,,4
+545,2026-05-26,PJ,Aprovado,,7
+546,2026-06-25,PF,Aprovado,,4
+547,2026-06-14,PJ,Aprovado,,7
+548,2026-04-01,PF,Aprovado,,4
+549,2026-02-17,PJ,Aprovado,,7
+550,2026-01-16,PF,Aprovado,,1
+551,2026-06-21,PF,Reprovado,Documento de identificação,2
+552,2026-01-18,PJ,Reprovado,Documentos societários,4
+553,2026-01-16,PF,Aprovado,,4
+554,2026-06-18,PF,Reprovado,Comprovante de posse do imóvel,1
+555,2026-01-05,PF,Aprovado,,3
+556,2026-01-05,PF,Aprovado,,4
+557,2026-02-15,PF,Reprovado,Documento de identificação,2
+558,2026-06-08,PF,Aprovado,,3
+559,2026-04-12,PF,Aprovado,,4
+560,2026-05-25,PF,Aprovado,,3
+561,2026-06-25,PJ,Reprovado,Alvará ou habite-se,7
+562,2026-01-09,PF,Aprovado,,4
+563,2026-01-15,PF,Aprovado,,1
+564,2026-05-08,PJ,Aprovado,,4
+565,2026-05-25,PJ,Aprovado,,6
+566,2026-01-11,PF,Aprovado,,4
+567,2026-03-11,PF,Reprovado,Alvará ou habite-se,1
+568,2026-02-15,PJ,Reprovado,Alvará ou habite-se,6
+569,2026-02-06,PJ,Aprovado,,5
+570,2026-01-20,PF,Aprovado,,4
+571,2026-06-23,PJ,Reprovado,Documentos societários,3
+572,2026-06-26,PJ,Aprovado,,4
+573,2026-01-14,PF,Aprovado,,1
+574,2026-03-29,PF,Aprovado,,4
+575,2026-03-25,PF,Aprovado,,4
+576,2026-05-06,PF,Aprovado,,4
+577,2026-04-21,PF,Aprovado,,4
+578,2026-01-22,PJ,Reprovado,Comprovante de posse do imóvel,2
+579,2026-01-22,PF,Aprovado,,2
+580,2026-04-10,PF,Reprovado,Documento de identificação,3
+581,2026-04-24,PF,Aprovado,,2
+582,2026-01-23,PF,Aprovado,,4
+583,2026-01-27,PF,Aprovado,,1
+584,2026-06-02,PF,Aprovado,,4
+585,2026-01-04,PF,Aprovado,,1
+586,2026-05-24,PJ,Aprovado,,6
+587,2026-05-14,PF,Aprovado,,2
+588,2026-03-10,PF,Aprovado,,1
+589,2026-02-12,PF,Aprovado,,4
+590,2026-01-20,PF,Aprovado,,4
+591,2026-06-02,PF,Aprovado,,2
+592,2026-03-19,PF,Aprovado,,4
+593,2026-03-26,PF,Aprovado,,2
+594,2026-03-18,PF,Aprovado,,2
+595,2026-05-03,PF,Aprovado,,3
+596,2026-03-16,PJ,Aprovado,,6
+597,2026-03-04,PF,Aprovado,,4
+598,2026-04-04,PF,Aprovado,,2
+599,2026-06-24,PJ,Reprovado,Documentos societários,7
+600,2026-02-23,PF,Aprovado,,1
